@@ -1,0 +1,1018 @@
+{
+  "IndexPath": "./seek.db",
+  "Mu": {},
+  "Data": {
+    "0": {
+      "cmd/search.go": 1,
+      "internal/engine/tfidf_engine.go": 2,
+      "seek.db": 1
+    },
+    "1": {
+      "cmd/index.go": 1,
+      "cmd/search.go": 3,
+      "go.mod": 1,
+      "internal/engine/tfidf_engine.go": 1,
+      "main.go": 4,
+      "seek.db": 325
+    },
+    "10": {
+      "seek.db": 2
+    },
+    "12": {
+      "seek.db": 2
+    },
+    "131": {
+      "seek.db": 1
+    },
+    "14": {
+      "seek.db": 1
+    },
+    "15": {
+      "seek.db": 1
+    },
+    "16": {
+      "seek.db": 2
+    },
+    "161": {
+      "seek.db": 1
+    },
+    "17": {
+      "seek.db": 1
+    },
+    "18": {
+      "seek.db": 1
+    },
+    "2": {
+      "cmd/index.go": 1,
+      "cmd/search.go": 1,
+      "go.mod": 1,
+      "main.go": 1,
+      "seek.db": 62
+    },
+    "22": {
+      "go.mod": 1,
+      "seek.db": 1
+    },
+    "23": {
+      "seek.db": 1
+    },
+    "233": {
+      "seek.db": 1
+    },
+    "247": {
+      "seek.db": 1
+    },
+    "25": {
+      "seek.db": 1
+    },
+    "27": {
+      "seek.db": 1
+    },
+    "2f": {
+      "cmd/search.go": 1,
+      "seek.db": 1
+    },
+    "3": {
+      "seek.db": 52
+    },
+    "31": {
+      "seek.db": 1
+    },
+    "33": {
+      "seek.db": 1
+    },
+    "37": {
+      "seek.db": 1
+    },
+    "4": {
+      "cmd/search.go": 1,
+      "seek.db": 13
+    },
+    "41": {
+      "seek.db": 2
+    },
+    "43": {
+      "seek.db": 1
+    },
+    "5": {
+      "seek.db": 13
+    },
+    "6": {
+      "cmd/search.go": 1,
+      "seek.db": 10
+    },
+    "67": {
+      "seek.db": 1
+    },
+    "7": {
+      "seek.db": 5
+    },
+    "8": {
+      "seek.db": 6
+    },
+    "9": {
+      "seek.db": 3
+    },
+    "a": {
+      "internal/engine/tokenizer.go": 3,
+      "seek.db": 1
+    },
+    "append": {
+      "internal/engine/tfidf_engine.go": 1,
+      "seek.db": 1
+    },
+    "args": {
+      "cmd/index.go": 1,
+      "cmd/search.go": 1,
+      "main.go": 2,
+      "seek.db": 1
+    },
+    "assets": {
+      "cmd/search.go": 1,
+      "seek.db": 1
+    },
+    "bool": {
+      "internal/engine/tfidf_engine.go": 3,
+      "internal/engine/tokenizer.go": 1,
+      "seek.db": 1
+    },
+    "bytes": {
+      "internal/engine/tfidf_engine.go": 2,
+      "seek.db": 1
+    },
+    "case": {
+      "main.go": 2,
+      "seek.db": 1
+    },
+    "chan": {
+      "internal/engine/scanner.go": 1,
+      "internal/engine/tfidf_engine.go": 2,
+      "seek.db": 1
+    },
+    "character": {
+      "internal/engine/tokenizer.go": 1,
+      "seek.db": 1
+    },
+    "close": {
+      "internal/engine/tfidf_engine.go": 3,
+      "seek.db": 1
+    },
+    "cmd": {
+      "cmd/index.go": 1,
+      "cmd/search.go": 1,
+      "main.go": 3,
+      "seek.db": 117
+    },
+    "command": {
+      "main.go": 2,
+      "seek.db": 1
+    },
+    "continue": {
+      "internal/engine/tfidf_engine.go": 2,
+      "seek.db": 1
+    },
+    "create": {
+      "internal/engine/tfidf_engine.go": 1,
+      "seek.db": 1
+    },
+    "d": {
+      "cmd/search.go": 2,
+      "internal/engine/scanner.go": 3,
+      "seek.db": 1
+    },
+    "data": {
+      "internal/engine/tfidf_engine.go": 6,
+      "seek.db": 1
+    },
+    "db": {
+      "cmd/index.go": 1,
+      "cmd/search.go": 1,
+      "seek.db": 161
+    },
+    "decode": {
+      "internal/engine/tfidf_engine.go": 2,
+      "seek.db": 1
+    },
+    "decoder": {
+      "internal/engine/tfidf_engine.go": 2,
+      "seek.db": 1
+    },
+    "default": {
+      "main.go": 1,
+      "seek.db": 1
+    },
+    "defer": {
+      "internal/engine/tfidf_engine.go": 5,
+      "seek.db": 1
+    },
+    "digit": {
+      "internal/engine/tokenizer.go": 1,
+      "seek.db": 1
+    },
+    "directory": {
+      "cmd/index.go": 1,
+      "internal/engine/tfidf_engine.go": 1,
+      "seek.db": 1
+    },
+    "direntry": {
+      "internal/engine/scanner.go": 1,
+      "seek.db": 1
+    },
+    "dirname": {
+      "internal/engine/scanner.go": 5,
+      "seek.db": 1
+    },
+    "dirpath": {
+      "internal/engine/engine.go": 1,
+      "internal/engine/scanner.go": 2,
+      "internal/engine/tfidf_engine.go": 3,
+      "seek.db": 1
+    },
+    "discovered": {
+      "internal/engine/scanner.go": 1,
+      "seek.db": 1
+    },
+    "discoverfiles": {
+      "internal/engine/scanner.go": 1,
+      "internal/engine/tfidf_engine.go": 1,
+      "seek.db": 1
+    },
+    "docswithterm": {
+      "internal/engine/tfidf_engine.go": 2,
+      "seek.db": 1
+    },
+    "ds": {
+      "internal/engine/scanner.go": 1,
+      "seek.db": 1
+    },
+    "e": {
+      "internal/engine/scanner.go": 4,
+      "internal/engine/tfidf_engine.go": 25,
+      "seek.db": 1
+    },
+    "encode": {
+      "internal/engine/tfidf_engine.go": 1,
+      "seek.db": 1
+    },
+    "encoder": {
+      "internal/engine/tfidf_engine.go": 3,
+      "seek.db": 1
+    },
+    "encoding": {
+      "internal/engine/tfidf_engine.go": 1,
+      "seek.db": 1
+    },
+    "engine": {
+      "cmd/index.go": 3,
+      "cmd/search.go": 3,
+      "internal/engine/engine.go": 1,
+      "internal/engine/scanner.go": 1,
+      "internal/engine/tfidf_engine.go": 1,
+      "internal/engine/tokenizer.go": 1,
+      "seek.db": 313
+    },
+    "err": {
+      "cmd/index.go": 3,
+      "cmd/search.go": 3,
+      "internal/engine/scanner.go": 5,
+      "internal/engine/tfidf_engine.go": 23,
+      "seek.db": 1
+    },
+    "errchan": {
+      "internal/engine/tfidf_engine.go": 3,
+      "seek.db": 1
+    },
+    "error": {
+      "internal/engine/engine.go": 2,
+      "internal/engine/scanner.go": 3,
+      "internal/engine/tfidf_engine.go": 7,
+      "seek.db": 1
+    },
+    "errorf": {
+      "internal/engine/tfidf_engine.go": 1,
+      "seek.db": 1
+    },
+    "exists": {
+      "internal/engine/tfidf_engine.go": 2,
+      "seek.db": 1
+    },
+    "exit": {
+      "cmd/index.go": 1,
+      "cmd/search.go": 2,
+      "main.go": 3,
+      "seek.db": 1
+    },
+    "exitonerror": {
+      "cmd/index.go": 1,
+      "cmd/search.go": 1,
+      "seek.db": 1
+    },
+    "failed": {
+      "cmd/index.go": 1,
+      "cmd/search.go": 1,
+      "internal/engine/tfidf_engine.go": 1,
+      "seek.db": 1
+    },
+    "fatal": {
+      "cmd/index.go": 2,
+      "cmd/search.go": 2,
+      "seek.db": 1
+    },
+    "fatalf": {
+      "cmd/index.go": 1,
+      "cmd/search.go": 1,
+      "seek.db": 1
+    },
+    "fieldsfunc": {
+      "internal/engine/tokenizer.go": 1,
+      "seek.db": 1
+    },
+    "file": {
+      "internal/engine/engine.go": 1,
+      "internal/engine/scanner.go": 1,
+      "internal/engine/tfidf_engine.go": 8,
+      "seek.db": 1
+    },
+    "filepath": {
+      "cmd/search.go": 1,
+      "internal/engine/engine.go": 1,
+      "internal/engine/scanner.go": 3,
+      "internal/engine/tfidf_engine.go": 5,
+      "seek.db": 1
+    },
+    "files": {
+      "cmd/search.go": 1,
+      "internal/engine/scanner.go": 1,
+      "internal/engine/tfidf_engine.go": 3,
+      "seek.db": 1
+    },
+    "filescores": {
+      "internal/engine/tfidf_engine.go": 3,
+      "seek.db": 1
+    },
+    "flag": {
+      "cmd/index.go": 4,
+      "cmd/search.go": 4,
+      "seek.db": 1
+    },
+    "float64": {
+      "internal/engine/engine.go": 1,
+      "internal/engine/tfidf_engine.go": 6,
+      "seek.db": 1
+    },
+    "fmt": {
+      "cmd/search.go": 7,
+      "internal/engine/tfidf_engine.go": 2,
+      "main.go": 3,
+      "seek.db": 1
+    },
+    "for": {
+      "cmd/search.go": 2,
+      "internal/engine/tfidf_engine.go": 5,
+      "seek.db": 1
+    },
+    "found": {
+      "cmd/search.go": 2,
+      "seek.db": 1
+    },
+    "fs": {
+      "cmd/index.go": 3,
+      "cmd/search.go": 3,
+      "internal/engine/scanner.go": 2,
+      "seek.db": 1
+    },
+    "func": {
+      "cmd/index.go": 1,
+      "cmd/search.go": 1,
+      "internal/engine/scanner.go": 2,
+      "internal/engine/tfidf_engine.go": 8,
+      "internal/engine/tokenizer.go": 2,
+      "main.go": 2,
+      "seek.db": 1
+    },
+    "git": {
+      "internal/engine/scanner.go": 1,
+      "seek.db": 1
+    },
+    "go": {
+      "go.mod": 1,
+      "internal/engine/tfidf_engine.go": 1,
+      "seek.db": 341
+    },
+    "i": {
+      "cmd/search.go": 2,
+      "internal/engine/tfidf_engine.go": 2,
+      "seek.db": 1
+    },
+    "idf": {
+      "internal/engine/tfidf_engine.go": 2,
+      "seek.db": 1
+    },
+    "idxengine": {
+      "cmd/index.go": 3,
+      "cmd/search.go": 3,
+      "seek.db": 1
+    },
+    "if": {
+      "cmd/index.go": 2,
+      "cmd/search.go": 3,
+      "internal/engine/scanner.go": 3,
+      "internal/engine/tfidf_engine.go": 12,
+      "main.go": 1,
+      "seek.db": 1
+    },
+    "import": {
+      "cmd/index.go": 1,
+      "cmd/search.go": 1,
+      "internal/engine/scanner.go": 1,
+      "internal/engine/tfidf_engine.go": 1,
+      "internal/engine/tokenizer.go": 1,
+      "main.go": 1,
+      "seek.db": 1
+    },
+    "index": {
+      "cmd/index.go": 6,
+      "internal/engine/tfidf_engine.go": 1,
+      "main.go": 3,
+      "seek.db": 41
+    },
+    "indexdirectory": {
+      "cmd/index.go": 1,
+      "internal/engine/engine.go": 1,
+      "internal/engine/tfidf_engine.go": 1,
+      "seek.db": 1
+    },
+    "indexfile": {
+      "internal/engine/tfidf_engine.go": 2,
+      "seek.db": 1
+    },
+    "indexing": {
+      "internal/engine/tfidf_engine.go": 3,
+      "seek.db": 1
+    },
+    "indexpath": {
+      "internal/engine/tfidf_engine.go": 6,
+      "seek.db": 1
+    },
+    "int": {
+      "internal/engine/tfidf_engine.go": 1,
+      "seek.db": 1
+    },
+    "interface": {
+      "internal/engine/engine.go": 1,
+      "seek.db": 1
+    },
+    "internal": {
+      "cmd/index.go": 1,
+      "cmd/search.go": 1,
+      "seek.db": 194
+    },
+    "io": {
+      "internal/engine/scanner.go": 1,
+      "seek.db": 1
+    },
+    "is": {
+      "internal/engine/tokenizer.go": 1,
+      "seek.db": 1
+    },
+    "isdigit": {
+      "internal/engine/tokenizer.go": 1,
+      "seek.db": 1
+    },
+    "isdir": {
+      "internal/engine/scanner.go": 1,
+      "seek.db": 1
+    },
+    "isletter": {
+      "internal/engine/tokenizer.go": 1,
+      "seek.db": 1
+    },
+    "j": {
+      "internal/engine/tfidf_engine.go": 2,
+      "seek.db": 1
+    },
+    "json": {
+      "internal/engine/engine.go": 2,
+      "internal/engine/tfidf_engine.go": 3,
+      "seek.db": 1
+    },
+    "len": {
+      "cmd/search.go": 2,
+      "internal/engine/tfidf_engine.go": 3,
+      "main.go": 1,
+      "seek.db": 1
+    },
+    "letter": {
+      "internal/engine/tokenizer.go": 1,
+      "seek.db": 1
+    },
+    "load": {
+      "internal/engine/tfidf_engine.go": 1,
+      "seek.db": 1
+    },
+    "lock": {
+      "internal/engine/scanner.go": 1,
+      "internal/engine/tfidf_engine.go": 2,
+      "seek.db": 1
+    },
+    "log": {
+      "cmd/index.go": 4,
+      "cmd/search.go": 4,
+      "internal/engine/scanner.go": 2,
+      "internal/engine/tfidf_engine.go": 5,
+      "internal/engine/tokenizer.go": 1,
+      "seek.db": 1
+    },
+    "lower": {
+      "internal/engine/tokenizer.go": 2,
+      "seek.db": 1
+    },
+    "main": {
+      "main.go": 2,
+      "seek.db": 26
+    },
+    "make": {
+      "internal/engine/tfidf_engine.go": 6,
+      "seek.db": 1
+    },
+    "map": {
+      "internal/engine/tfidf_engine.go": 8,
+      "seek.db": 1
+    },
+    "matches": {
+      "cmd/search.go": 1,
+      "seek.db": 1
+    },
+    "matching": {
+      "cmd/search.go": 2,
+      "seek.db": 1
+    },
+    "matchingfiles": {
+      "internal/engine/tfidf_engine.go": 3,
+      "seek.db": 1
+    },
+    "math": {
+      "internal/engine/tfidf_engine.go": 2,
+      "seek.db": 1
+    },
+    "mathematical": {
+      "cmd/search.go": 1,
+      "seek.db": 1
+    },
+    "missing": {
+      "cmd/index.go": 1,
+      "cmd/search.go": 1,
+      "seek.db": 1
+    },
+    "mod": {
+      "seek.db": 7
+    },
+    "module": {
+      "go.mod": 1,
+      "seek.db": 1
+    },
+    "modules": {
+      "internal/engine/scanner.go": 1,
+      "seek.db": 1
+    },
+    "mu": {
+      "internal/engine/scanner.go": 2,
+      "internal/engine/tfidf_engine.go": 9,
+      "seek.db": 1
+    },
+    "n": {
+      "cmd/search.go": 2,
+      "seek.db": 1
+    },
+    "name": {
+      "internal/engine/scanner.go": 1,
+      "seek.db": 1
+    },
+    "newdecoder": {
+      "internal/engine/tfidf_engine.go": 1,
+      "seek.db": 1
+    },
+    "newencoder": {
+      "internal/engine/tfidf_engine.go": 1,
+      "seek.db": 1
+    },
+    "newflagset": {
+      "cmd/index.go": 1,
+      "cmd/search.go": 1,
+      "seek.db": 1
+    },
+    "newtfidfengine": {
+      "cmd/index.go": 1,
+      "cmd/search.go": 1,
+      "internal/engine/tfidf_engine.go": 1,
+      "seek.db": 1
+    },
+    "nicely": {
+      "cmd/search.go": 1,
+      "seek.db": 1
+    },
+    "nil": {
+      "cmd/index.go": 1,
+      "cmd/search.go": 1,
+      "internal/engine/scanner.go": 3,
+      "internal/engine/tfidf_engine.go": 18,
+      "seek.db": 1
+    },
+    "no": {
+      "cmd/search.go": 1,
+      "seek.db": 1
+    },
+    "node": {
+      "internal/engine/scanner.go": 1,
+      "seek.db": 1
+    },
+    "not": {
+      "internal/engine/tokenizer.go": 1,
+      "seek.db": 1
+    },
+    "nresults": {
+      "cmd/search.go": 1,
+      "seek.db": 1
+    },
+    "open": {
+      "internal/engine/tfidf_engine.go": 1,
+      "seek.db": 1
+    },
+    "or": {
+      "internal/engine/tokenizer.go": 1,
+      "seek.db": 1
+    },
+    "os": {
+      "cmd/index.go": 3,
+      "cmd/search.go": 4,
+      "internal/engine/tfidf_engine.go": 4,
+      "main.go": 6,
+      "seek.db": 1
+    },
+    "out": {
+      "cmd/search.go": 1,
+      "seek.db": 1
+    },
+    "package": {
+      "cmd/index.go": 1,
+      "cmd/search.go": 1,
+      "internal/engine/engine.go": 1,
+      "internal/engine/scanner.go": 1,
+      "internal/engine/tfidf_engine.go": 1,
+      "internal/engine/tokenizer.go": 1,
+      "main.go": 1,
+      "seek.db": 1
+    },
+    "parse": {
+      "cmd/index.go": 1,
+      "cmd/search.go": 1,
+      "seek.db": 1
+    },
+    "path": {
+      "cmd/index.go": 9,
+      "internal/engine/engine.go": 1,
+      "internal/engine/scanner.go": 5,
+      "internal/engine/tfidf_engine.go": 7,
+      "seek.db": 1
+    },
+    "pathschan": {
+      "internal/engine/scanner.go": 2,
+      "internal/engine/tfidf_engine.go": 4,
+      "seek.db": 1
+    },
+    "print": {
+      "cmd/search.go": 1,
+      "seek.db": 1
+    },
+    "printf": {
+      "cmd/search.go": 2,
+      "internal/engine/scanner.go": 1,
+      "internal/engine/tfidf_engine.go": 3,
+      "seek.db": 1
+    },
+    "println": {
+      "cmd/search.go": 4,
+      "internal/engine/tokenizer.go": 1,
+      "main.go": 2,
+      "seek.db": 1
+    },
+    "printusage": {
+      "main.go": 3,
+      "seek.db": 1
+    },
+    "query": {
+      "cmd/search.go": 9,
+      "internal/engine/engine.go": 1,
+      "internal/engine/tfidf_engine.go": 2,
+      "seek.db": 1
+    },
+    "querytokens": {
+      "internal/engine/tfidf_engine.go": 3,
+      "seek.db": 1
+    },
+    "r": {
+      "internal/engine/tokenizer.go": 3,
+      "seek.db": 1
+    },
+    "range": {
+      "cmd/search.go": 1,
+      "internal/engine/tfidf_engine.go": 5,
+      "seek.db": 1
+    },
+    "readfile": {
+      "internal/engine/tfidf_engine.go": 1,
+      "seek.db": 1
+    },
+    "relevance": {
+      "cmd/search.go": 1,
+      "seek.db": 1
+    },
+    "render": {
+      "cmd/search.go": 1,
+      "seek.db": 1
+    },
+    "required": {
+      "cmd/index.go": 1,
+      "cmd/search.go": 1,
+      "seek.db": 1
+    },
+    "res": {
+      "cmd/search.go": 3,
+      "seek.db": 1
+    },
+    "result": {
+      "internal/engine/engine.go": 2,
+      "internal/engine/tfidf_engine.go": 3,
+      "seek.db": 1
+    },
+    "results": {
+      "cmd/search.go": 6,
+      "internal/engine/tfidf_engine.go": 7,
+      "seek.db": 1
+    },
+    "return": {
+      "cmd/search.go": 1,
+      "internal/engine/scanner.go": 5,
+      "internal/engine/tfidf_engine.go": 16,
+      "internal/engine/tokenizer.go": 2,
+      "seek.db": 1
+    },
+    "rlock": {
+      "internal/engine/tfidf_engine.go": 2,
+      "seek.db": 1
+    },
+    "rune": {
+      "internal/engine/tokenizer.go": 1,
+      "seek.db": 1
+    },
+    "runindex": {
+      "cmd/index.go": 1,
+      "main.go": 1,
+      "seek.db": 1
+    },
+    "runlock": {
+      "internal/engine/tfidf_engine.go": 2,
+      "seek.db": 1
+    },
+    "runsearch": {
+      "cmd/search.go": 1,
+      "main.go": 1,
+      "seek.db": 1
+    },
+    "rwmutex": {
+      "internal/engine/tfidf_engine.go": 1,
+      "seek.db": 1
+    },
+    "s": {
+      "cmd/search.go": 1,
+      "internal/engine/scanner.go": 1,
+      "internal/engine/tfidf_engine.go": 3,
+      "seek.db": 1
+    },
+    "save": {
+      "internal/engine/tfidf_engine.go": 2,
+      "seek.db": 1
+    },
+    "scanner": {
+      "seek.db": 44
+    },
+    "score": {
+      "cmd/search.go": 2,
+      "internal/engine/engine.go": 2,
+      "internal/engine/tfidf_engine.go": 5,
+      "seek.db": 1
+    },
+    "search": {
+      "cmd/search.go": 5,
+      "internal/engine/engine.go": 1,
+      "internal/engine/tfidf_engine.go": 1,
+      "main.go": 3,
+      "seek.db": 77
+    },
+    "searchengine": {
+      "cmd/index.go": 1,
+      "cmd/search.go": 1,
+      "internal/engine/engine.go": 1,
+      "seek.db": 1
+    },
+    "searching": {
+      "cmd/search.go": 1,
+      "seek.db": 1
+    },
+    "seek": {
+      "cmd/index.go": 4,
+      "cmd/search.go": 3,
+      "go.mod": 1,
+      "main.go": 3,
+      "seek.db": 161
+    },
+    "setindent": {
+      "internal/engine/tfidf_engine.go": 1,
+      "seek.db": 1
+    },
+    "skipdir": {
+      "internal/engine/scanner.go": 1,
+      "seek.db": 1
+    },
+    "slice": {
+      "internal/engine/tfidf_engine.go": 1,
+      "seek.db": 1
+    },
+    "sort": {
+      "internal/engine/tfidf_engine.go": 2,
+      "seek.db": 1
+    },
+    "splits": {
+      "internal/engine/tokenizer.go": 1,
+      "seek.db": 1
+    },
+    "store": {
+      "internal/engine/scanner.go": 1,
+      "seek.db": 1
+    },
+    "string": {
+      "cmd/index.go": 1,
+      "cmd/search.go": 1,
+      "internal/engine/engine.go": 3,
+      "internal/engine/scanner.go": 3,
+      "internal/engine/tfidf_engine.go": 15,
+      "internal/engine/tokenizer.go": 3,
+      "seek.db": 1
+    },
+    "strings": {
+      "internal/engine/tokenizer.go": 3,
+      "seek.db": 1
+    },
+    "struct": {
+      "internal/engine/engine.go": 1,
+      "internal/engine/tfidf_engine.go": 1,
+      "seek.db": 1
+    },
+    "switch": {
+      "main.go": 1,
+      "seek.db": 1
+    },
+    "sync": {
+      "internal/engine/tfidf_engine.go": 2,
+      "seek.db": 1
+    },
+    "terminal": {
+      "cmd/search.go": 1,
+      "seek.db": 1
+    },
+    "text": {
+      "internal/engine/tokenizer.go": 4,
+      "seek.db": 1
+    },
+    "tf": {
+      "internal/engine/tfidf_engine.go": 2,
+      "seek.db": 1
+    },
+    "tfidf": {
+      "internal/engine/tfidf_engine.go": 2,
+      "seek.db": 101
+    },
+    "tfidfengine": {
+      "internal/engine/scanner.go": 1,
+      "internal/engine/tfidf_engine.go": 8,
+      "seek.db": 1
+    },
+    "the": {
+      "cmd/search.go": 3,
+      "internal/engine/tokenizer.go": 1,
+      "seek.db": 1
+    },
+    "their": {
+      "cmd/search.go": 1,
+      "seek.db": 1
+    },
+    "to": {
+      "cmd/index.go": 2,
+      "cmd/search.go": 3,
+      "internal/engine/tfidf_engine.go": 1,
+      "seek.db": 1
+    },
+    "token": {
+      "internal/engine/tfidf_engine.go": 6,
+      "seek.db": 1
+    },
+    "tokenize": {
+      "internal/engine/tfidf_engine.go": 2,
+      "internal/engine/tokenizer.go": 1,
+      "seek.db": 1
+    },
+    "tokenizer": {
+      "seek.db": 32
+    },
+    "tokenizing": {
+      "internal/engine/tokenizer.go": 1,
+      "seek.db": 1
+    },
+    "tokens": {
+      "internal/engine/tfidf_engine.go": 2,
+      "seek.db": 1
+    },
+    "tolower": {
+      "internal/engine/tokenizer.go": 1,
+      "seek.db": 1
+    },
+    "top": {
+      "cmd/search.go": 1,
+      "seek.db": 1
+    },
+    "totaldocuments": {
+      "internal/engine/tfidf_engine.go": 3,
+      "seek.db": 1
+    },
+    "true": {
+      "internal/engine/scanner.go": 1,
+      "seek.db": 1
+    },
+    "type": {
+      "internal/engine/engine.go": 2,
+      "internal/engine/tfidf_engine.go": 1,
+      "seek.db": 1
+    },
+    "unicode": {
+      "internal/engine/tokenizer.go": 3,
+      "seek.db": 1
+    },
+    "unlock": {
+      "internal/engine/scanner.go": 1,
+      "internal/engine/tfidf_engine.go": 2,
+      "seek.db": 1
+    },
+    "usage": {
+      "cmd/index.go": 1,
+      "cmd/search.go": 1,
+      "main.go": 2,
+      "seek.db": 1
+    },
+    "v": {
+      "cmd/index.go": 1,
+      "cmd/search.go": 2,
+      "seek.db": 1
+    },
+    "var": {
+      "cmd/index.go": 1,
+      "cmd/search.go": 1,
+      "internal/engine/tfidf_engine.go": 1,
+      "seek.db": 1
+    },
+    "vendor": {
+      "internal/engine/scanner.go": 1,
+      "seek.db": 1
+    },
+    "w": {
+      "internal/engine/tfidf_engine.go": 1,
+      "seek.db": 1
+    },
+    "walkdir": {
+      "internal/engine/scanner.go": 1,
+      "seek.db": 1
+    },
+    "weightings": {
+      "cmd/search.go": 1,
+      "seek.db": 1
+    },
+    "whenever": {
+      "internal/engine/tokenizer.go": 1,
+      "seek.db": 1
+    },
+    "with": {
+      "cmd/search.go": 1,
+      "seek.db": 1
+    }
+  },
+  "Files": {
+    "cmd/index.go": true,
+    "cmd/search.go": true,
+    "go.mod": true,
+    "internal/engine/engine.go": true,
+    "internal/engine/scanner.go": true,
+    "internal/engine/tfidf_engine.go": true,
+    "internal/engine/tokenizer.go": true,
+    "main.go": true,
+    "seek.db": true
+  }
+}
